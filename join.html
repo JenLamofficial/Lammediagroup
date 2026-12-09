@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join The Bold Builders Community | Lam Media Group</title>
+<meta name="description" content="Networking Zooms every two weeks, a WhatsApp growth group and access to Jen and her team.">
+<link rel="icon" href="Brand%20Assets/lam-media-group-profile-white.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&family=Libre+Caslon+Text&display=swap">
+<link rel="stylesheet" href="pages.css">
+</head>
+<body>
+
+<header class="site-head navy">
+  <div class="wrap">
+    <a href="index.html" class="link" aria-label="Lam Media Group, home"><img src="Brand%20Assets/lam-media-group-primary-white.png" alt="Lam Media Group" width="168" height="112"></a>
+    <a href="index.html" class="link">Back to home</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <p class="label">Community</p>
+    <h1 class="display">The Bold Builders Community</h1>
+    <p class="muted" style="margin-top:12px">Stop building your brand alone.</p>
+
+    <div class="join">
+      <section aria-labelledby="included">
+        <h2 class="title" id="included">What's included</h2>
+        <ul style="margin-top:16px">
+          <li>Networking Zooms every two weeks</li>
+          <li>Social media growth group on WhatsApp</li>
+          <li>Access to Jen and her team</li>
+        </ul>
+        <p class="small muted" style="margin-top:16px">Event times and the WhatsApp invite are sent after you join.</p>
+      </section>
+
+      <form class="checkout" id="join-form" novalidate>
+        <!-- Founding rate ends December 31, 2026. Update this box, the button and the home page before January 1. -->
+        <p class="label">Founding rate</p>
+        <p class="amount">$29<span class="small muted" style="font-family:Jost,sans-serif"> per month</span></p>
+        <p class="disclosure" style="margin-top:24px">The Bold Builders Community: $29 per month through December 31, 2026, then $67 per month. Your membership renews automatically every month until you cancel. Today you will be charged $29, and then $29 on the same date each month (if you join before January 1, you keep the $29 rate for as long as your membership stays active; if you cancel and rejoin later, the price at that time applies, currently $67). You can cancel at any time by emailing <a href="mailto:admin@lammediagroup.com">admin@lammediagroup.com</a>. Cancelling stops future charges, and you keep access until the end of the period you paid for. See our <a href="refund-policy.html">Refund and Cancellation Policy</a> and <a href="community-terms.html">Community Terms</a>.</p>
+        <label class="consent"><input type="checkbox" id="agree" required><span>I agree to the <a href="community-terms.html">Community Terms</a> and the <a href="refund-policy.html">Refund and Cancellation Policy</a>, and I authorize Lam Media Group to charge my card on a monthly basis until I cancel.</span></label>
+        <p class="error" id="join-error" role="alert"></p>
+        <button type="submit" class="btn">Join for $29 a month</button>
+      </form>
+    </div>
+  </div>
+</main>
+
+<footer class="site-foot navy">
+  <div class="wrap">
+    <p>© 2026 Lam Media Group</p>
+    <nav aria-label="Policies">
+      <a class="link" href="#" data-link="privacy">Privacy Policy</a>
+      <a class="link" href="#" data-link="terms">Terms of Use</a>
+      <a class="link" href="community-terms.html">Community Terms</a>
+      <a class="link" href="refund-policy.html">Refund and Cancellation Policy</a>
+      <a class="link" href="mailto:admin@lammediagroup.com">admin@lammediagroup.com</a>
+    </nav>
+  </div>
+</footer>
+
+<div id="notice" role="status"></div>
+<script src="pages.js"></script>
+<script>
+  // The checkout only opens after the box is ticked
+  document.querySelector('#join-form').addEventListener('submit', e => {
+    e.preventDefault();
+    const error = document.querySelector('#join-error');
+    if (!document.querySelector('#agree').checked) {
+      error.textContent = 'Please tick the box to agree before joining.';
+      document.querySelector('#agree').focus();
+      return;
+    }
+    error.textContent = '';
+    if (LINKS.checkout) location.href = LINKS.checkout;
+    else location.href = 'mailto:admin@lammediagroup.com?subject=' + encodeURIComponent('Join the Bold Builders Community') + '&body=' + encodeURIComponent('Hi, I would like to join the Bold Builders Community at the founding rate. Please send me the sign-up link.');
+  });
+</script>
+</body>
+</html>

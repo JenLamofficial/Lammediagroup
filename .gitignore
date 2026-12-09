@@ -1,0 +1,9 @@
+# Working files that should not go on the live site
+.DS_Store
+temporary screenshots/
+old versions/
+1st page.png
+Brand Assets/page *.png
+CLAUDE.md
+serve.mjs
+screenshot.mjs
