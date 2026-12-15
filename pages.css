@@ -74,3 +74,23 @@ main { padding-block: 64px 96px; }
 .prose li::marker { color: #1f4d3a; }
 .prose strong { font-weight: 500; color: #0b0b0c; }
 .prose h3 { margin-top: 20px; font-size: 16px; line-height: 24px; font-weight: 500; }
+
+/* Community sign-up: intro, feature list, checklist, "different" section */
+.intro { max-width: 68ch; margin-top: 32px; }
+.intro p + p { margin-top: 12px; color: #2d2d33; }
+.intro .title + p { margin-top: 16px; }
+.join .features li { padding-block: 20px; }
+.features h3 { font-size: 16px; line-height: 24px; font-weight: 500; }
+.features p { margin-top: 4px; color: #2d2d33; }
+@media (min-width: 900px) { .checkout { position: sticky; top: 24px; align-self: start; } }
+.join .checks { margin-top: 20px; border-top: 0; }
+.join .checks li { position: relative; padding: 4px 0 4px 28px; border-bottom: 0; font-size: 15px; }
+.checks li::before { content: ""; position: absolute; left: 2px; top: 10px; width: 12px; height: 7px; border-left: 2px solid #1f4d3a; border-bottom: 2px solid #1f4d3a; transform: rotate(-45deg); }
+.terms-head { margin-top: 28px; padding-top: 20px; border-top: 1px solid #dedcd7; font-size: 14px; line-height: 20px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; }
+.different { margin-top: 96px; padding-top: 64px; border-top: 1px solid #dedcd7; }
+.different .display { margin-top: 0; }
+.different-body { max-width: 68ch; margin-top: 24px; }
+.different-body p + p { margin-top: 12px; }
+.different-body p { color: #2d2d33; }
+.different-body .closer { margin-top: 24px; font-family: "Libre Caslon Text", Georgia, serif; font-size: 20px; line-height: 32px; color: #1f4d3a; }
+.results { max-width: 68ch; margin-top: 40px; }

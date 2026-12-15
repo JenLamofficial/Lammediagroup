@@ -162,6 +162,18 @@
   /* Hero animation: dark dome, glowing ring, circling icons, pulsing lines and a blue glow */
   .sky { position: absolute; z-index: -1; inset: 0; pointer-events: none; }
   /* Not named "ring": Tailwind has its own .ring class, which draws a blue outline */
+  /* Marketing Expert seal (hero) */
+  .seal { width: 136px; height: 136px; margin-inline: auto; margin-bottom: 0; transform: rotate(-8deg); transition: transform .5s cubic-bezier(.34,1.56,.64,1); }
+  .seal:hover { transform: rotate(0deg) scale(1.04); }
+  @media (min-width: 768px) { .seal { width: 152px; height: 152px; } }
+  .seal svg { width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 10px 24px rgba(5,10,30,.45)) drop-shadow(0 2px 6px rgba(134,196,168,.12)); }
+  .seal-fill { fill: #0f1d3c; }
+  .seal-line { fill: none; stroke: #86c4a8; }
+  .seal-star { fill: #86c4a8; }
+  .seal-ring-text { letter-spacing: .22em; font: 500 10.5px Jost, "Helvetica Neue", Arial, sans-serif; fill: #ffffff; }
+  .seal-big { font: 400 34px "Libre Caslon Text", Georgia, serif; fill: #ffffff; letter-spacing: -.02em; }
+  .seal-small { font: 500 8px Jost, "Helvetica Neue", Arial, sans-serif; letter-spacing: .2em; fill: #86c4a8; }
+  @media (prefers-reduced-motion: reduce) { .seal { transition: none; } }
   .hero-ring { position: absolute; left: 50%; top: 958px; width: 0; height: 0; }
   @media (max-width: 767px) { .hero-ring { top: 990px; } }
   @media (min-width: 1024px) { .hero-ring { top: 895px; } }
@@ -223,11 +235,30 @@
   <section id="hero" class="container-max enter flex flex-col items-center pb-9 pt-[128px] text-center md:pt-[136px] lg:pt-[176px]">
     <p class="label text-on-panel-muted">Marketing agency for entrepreneurs</p>
     <h1 class="display-xl mt-5">Build a Brand People Trust, <br class="hidden lg:block">Follow, and Pay For.</h1>
-    <p class="lead mt-6 text-on-panel-muted">We help entrepreneurs get clear on their offer, get seen online, and get every lead followed up automatically.</p>
+    <p class="lead mx-auto mt-6 text-center text-on-panel-muted" style="text-wrap:balance">We help entrepreneurs get clear on their offer, get seen online, and get every lead followed up automatically.</p>
     <div class="mt-7 flex w-full flex-col justify-center gap-4 sm:flex-row">
       <a href="#" class="btn primary" data-link="booking">Book a free intro call</a>
       <a href="#offers" class="btn">See the offers</a>
     </div>
+    <figure class="seal mt-7" role="img" aria-label="Marketing Expert seal: Lam Media Group, 10+ years in business">
+      <svg viewBox="0 0 160 160" aria-hidden="true">
+        <defs>
+          <path id="seal-top" d="M21,80 A59,59 0 0,1 139,80"/>
+          <path id="seal-bottom" d="M14,80 A66,66 0 0,0 146,80"/>
+        </defs>
+        <circle class="seal-fill" cx="80" cy="80" r="77"/>
+        <circle cx="80" cy="80" r="77" class="seal-line" stroke-width="1.5"/>
+        <circle cx="80" cy="80" r="72" class="seal-line" stroke-width=".75" stroke-dasharray="1.5 3"/>
+        <circle cx="80" cy="80" r="47" class="seal-line" stroke-width=".75"/>
+        <text class="seal-ring-text" text-anchor="middle"><textPath href="#seal-top" startOffset="50%">MARKETING EXPERT</textPath></text>
+        <text class="seal-ring-text" text-anchor="middle"><textPath href="#seal-bottom" startOffset="50%">LAM MEDIA GROUP</textPath></text>
+        <path class="seal-star" d="M18,76 l1.2,2.8 2.8,1.2 -2.8,1.2 -1.2,2.8 -1.2,-2.8 -2.8,-1.2 2.8,-1.2z"/>
+        <path class="seal-star" d="M142,76 l1.2,2.8 2.8,1.2 -2.8,1.2 -1.2,2.8 -1.2,-2.8 -2.8,-1.2 2.8,-1.2z"/>
+        <text x="80" y="88" text-anchor="middle" class="seal-big">10+</text>
+        <text x="80" y="104" text-anchor="middle" class="seal-small">YEARS IN</text>
+        <text x="80" y="114" text-anchor="middle" class="seal-small">BUSINESS</text>
+      </svg>
+    </figure>
   </section>
 </div>
 
@@ -270,13 +301,12 @@
           <ul class="mt-5">
             <li>Networking Zooms every two weeks</li>
             <li>Social media growth group on WhatsApp</li>
-            <li>Access to Jen and her team</li>
           </ul>
           <div class="mt-auto pt-6">
-            <!-- Founding rate ends December 31, 2026. After that, show only $67 per month here and on join.html. -->
+            <!-- Founding rate is limited to the first 30 members. Update this card and join.html when it closes. -->
             <p class="amount font-display mt-4">$29</p>
             <p class="small muted">per month, founding rate</p>
-            <p class="small muted mt-1">Join by December 31, 2026 to keep this rate. Then $67 per month for new members.</p>
+            <p class="small muted mt-1">Limited to our first 30 founding members. Keep this rate for as long as your membership stays active.</p>
             <a href="join.html" class="btn primary mt-5">Join the Community</a>
           </div>
         </article>
@@ -479,7 +509,7 @@
         <p class="text-ink-muted" id="quiz-thanks"></p>
         <div class="mt-5 border border-line p-5" id="quiz-community" hidden>
           <p class="label text-ink-muted">A good first step</p>
-          <p class="mt-2">The Bold Builders Community: networking Zooms every two weeks, a WhatsApp growth group and access to Jen and her team, for $29 per month.</p>
+          <p class="mt-2">The Bold Builders Community: networking Zooms every two weeks and a WhatsApp growth group, for $29 per month.</p>
           <a href="join.html" class="btn mt-4">Join the Community</a>
         </div>
         <p class="mt-6 font-medium">Pick a time for your intro call</p>
