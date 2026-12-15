@@ -1,6 +1,6 @@
 // Links shared by the community sign-up and policy pages. Paste each full web address between the quotes.
 const LINKS = {
-  checkout: '',  // HighLevel order form or payment link for the community
+  checkout: 'https://buy.stripe.com/eVqaEX3jB1So6zJcRNfw400',  // Stripe payment link for the Bold Builders Community ($29/month)
   privacy: 'privacy-policy.html',
   terms: 'terms-of-use.html'
 };
