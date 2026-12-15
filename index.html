@@ -4,197 +4,28 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lam Media Group | Marketing agency for entrepreneurs</title>
-<meta name="description" content="Lam Media Group is a marketing agency that helps entrepreneurs build brands people trust, follow, and pay for.">
+<meta name="description" content="Lam Media Group helps entrepreneurs build brands people trust, follow, and pay for: clear offers, a strong online presence and automatic lead follow-up.">
+<link rel="canonical" href="https://lammediagroup.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lam Media Group">
+<meta property="og:title" content="Lam Media Group | Marketing agency for entrepreneurs">
+<meta property="og:description" content="Lam Media Group helps entrepreneurs build brands people trust, follow, and pay for: clear offers, a strong online presence and automatic lead follow-up.">
+<meta property="og:url" content="https://lammediagroup.com/">
+<meta property="og:image" content="https://lammediagroup.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lam Media Group: Build a Brand People Trust, Follow, and Pay For.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lam Media Group | Marketing agency for entrepreneurs">
+<meta name="twitter:description" content="Lam Media Group helps entrepreneurs build brands people trust, follow, and pay for: clear offers, a strong online presence and automatic lead follow-up.">
+<meta name="twitter:image" content="https://lammediagroup.com/og-image.png">
 <link rel="icon" href="Brand%20Assets/lam-media-group-profile-white.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&family=Libre+Caslon+Text&display=swap">
 <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-<script>
-  // Values come from the Lam Media Group brand kit (tokens.json)
-  tailwind.config = { theme: {
-    colors: {
-      transparent: 'transparent', surface: '#ffffff', raised: '#f6f5f3', stone: '#eceae6',
-      ink: '#0b0b0c', 'ink-muted': '#505057', 'ink-subtle': '#66666d', line: '#dedcd7', 'line-strong': '#7c7c83',
-      panel: '#0b0b0c', 'on-panel': '#ffffff', 'on-panel-muted': '#b4b4bb',
-      accent: '#1f4d3a', 'accent-ink': '#1a4332', 'accent-on-panel': '#86c4a8'
-    },
-    spacing: { 0: '0', 1: '4px', 2: '8px', 3: '12px', 4: '16px', 5: '24px', 6: '32px', 7: '48px', 8: '64px', 9: '96px', 10: '128px' },
-    borderRadius: { none: '0', sm: '2px', md: '4px' },
-    fontFamily: { display: ['"Libre Caslon Text"', 'Georgia', '"Times New Roman"', 'serif'], sans: ['Jost', '"Helvetica Neue"', 'Arial', 'sans-serif'] }
-  } };
-</script>
-<style>
-  html { scroll-behavior: smooth; }
-  body { margin: 0; background: #fff; color: #0b0b0c; font: 400 16px/26px Jost, "Helvetica Neue", Arial, sans-serif; }
-  .container-max { width: 100%; max-width: 1264px; margin-inline: auto; padding-inline: 16px; }
-  @media (min-width: 768px) { .container-max { padding-inline: 32px; } }
-  .section { padding-block: 64px; }
-  @media (min-width: 768px) { .section { padding-block: 96px; } }
-
-  /* Type styles */
-  .display-xl, .display-lg, .headline, .title { font-family: "Libre Caslon Text", Georgia, "Times New Roman", serif; font-weight: 400; text-wrap: balance; }
-  .display-xl { font-size: 44px; line-height: 48px; letter-spacing: -.01em; }
-  .display-lg { font-size: 36px; line-height: 42px; letter-spacing: -.01em; }
-  .headline { font-size: 30px; line-height: 38px; letter-spacing: -.005em; }
-  .title { font-size: 28px; line-height: 36px; }
-  .lead { max-width: 62ch; font-size: 20px; line-height: 32px; }
-  .small { font-size: 14px; line-height: 22px; }
-  .label { font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; }
-  .amount { font-size: 56px; line-height: 62px; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
-  @media (min-width: 768px) {
-    .display-xl { font-size: 56px; line-height: 62px; }
-    .display-lg { font-size: 56px; line-height: 62px; }
-    .headline { font-size: 40px; line-height: 48px; }
-  }
-  @media (min-width: 1100px) { .display-xl { font-size: 72px; line-height: 76px; } }
-
-  .rule { display: block; width: 48px; height: 2px; background: #1f4d3a; }
-  .on-dark .rule { background: #86c4a8; }
-
-  /* Buttons */
-  .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 32px; border: 1px solid #7c7c83; color: #0b0b0c; font-size: 14px; line-height: 16px; font-weight: 500; letter-spacing: .12em; text-align: center; text-transform: uppercase; }
-  .btn:hover { background: #eceae6; }
-  .on-dark .btn { border-color: #b4b4bb; color: #fff; }
-  .on-dark .btn:hover { background: rgba(255,255,255,.08); }
-  .on-dark .btn.primary { border-color: #fff; background: #fff; color: #0b0b0c; }
-  .on-dark .btn.primary:hover { border-color: #b4b4bb; background: #b4b4bb; }
-  .link:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
-  .btn:active, .link:active, .logo:active { opacity: .75; }
-  .logo:hover { opacity: .85; }
-  :focus-visible { outline: 2px solid #0b0b0c; outline-offset: 2px; }
-  .on-dark :focus-visible { outline-color: #fff; }
-
-  /* The supplied logo has a clear margin built in, so it is nudged to line up with the text */
-  .logo { display: inline-block; }
-  .logo img { width: 168px; height: 112px; }
-  @media (min-width: 768px) { .logo.edge { margin-left: -8px; } }
-
-  /* Offers */
-  .offer { display: flex; flex-direction: column; padding: 32px; border: 1px solid #dedcd7; background: #fff; }
-  .offer .muted { color: #505057; }
-  .offer li { padding-block: 12px; border-top: 1px solid #dedcd7; font-size: 14px; line-height: 22px; }
-  .offer .btn { width: 100%; padding-inline: 16px; }
-  .offer.feature { border-color: rgba(140,165,235,.42); background: #10111a; color: #fff; }
-  .offer.feature .muted { color: #b4b4bb; }
-  .offer.feature li { border-top-color: rgba(255,255,255,.18); }
-  @media (min-width: 1100px) { .offer .promise { min-height: 78px; } .offer .title { min-height: 72px; } }
-
-  /* Grow Smarter System: everything included */
-  .grow-panel { scroll-margin-top: 24px; padding: 32px; border: 1px solid rgba(140,165,235,.42); background: #10111a; }
-  @media (min-width: 768px) { .grow-panel { padding: 48px; } }
-  .grow-list { display: grid; border-top: 1px solid rgba(255,255,255,.18); }
-  @media (min-width: 768px) { .grow-list { grid-template-columns: 1fr 1fr; column-gap: 32px; } }
-  .grow-list li { display: flex; gap: 12px; padding-block: 12px; border-bottom: 1px solid rgba(255,255,255,.18); font-size: 15px; line-height: 24px; }
-  .grow-list li::before { content: ""; flex: none; width: 6px; height: 6px; margin-top: 9px; background: #86c4a8; }
-  .grow-list li:last-child { color: #b4b4bb; }
-  .offer .inline-link { color: #0b0b0c; }
-  .offer .inline-link:hover { color: #1f4d3a; }
-
-  /* Channels: the logo joined to five channels by hairlines */
-  .channels { display: grid; border-top: 1px solid #dedcd7; }
-  .channels li { display: flex; align-items: center; gap: 16px; padding-block: 16px; border-bottom: 1px solid #dedcd7; }
-  .channels svg { width: 32px; height: 32px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: square; stroke-linejoin: miter; }
-  .trunk { display: none; }
-  @media (min-width: 768px) {
-    .trunk { display: block; width: 1px; height: 48px; margin-inline: auto; background: #7c7c83; }
-    .channels { grid-template-columns: repeat(4, 1fr); border: 0; }
-    .channels li { position: relative; flex-direction: column; gap: 12px; padding: 64px 8px 0; border: 0; text-align: center; }
-    .channels li::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: #7c7c83; }
-    .channels li:first-child::before { left: 50%; }
-    .channels li:last-child::before { right: 50%; }
-    .channels li::after { content: ""; position: absolute; top: 0; left: 50%; width: 1px; height: 48px; background: #7c7c83; }
-  }
-
-  /* Social bar along the very top */
-  .social-bar { position: relative; border-bottom: 1px solid #34446b; }
-  .social-bar a { display: grid; place-items: center; width: 40px; height: 40px; color: #b4b4bb; }
-  .social-bar a:hover { color: #fff; }
-  .social-bar a:active { opacity: .75; }
-  .social-bar svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
-
-  /* Booking questionnaire */
-  #quiz { width: 100%; max-width: 640px; max-height: calc(100dvh - 32px); margin: auto; padding: 0; border: 1px solid #dedcd7; background: #fff; color: #0b0b0c; box-shadow: 0 24px 64px -24px rgba(11,11,12,.45); }
-  #quiz::backdrop { background: rgba(11,11,12,.6); }
-  #quiz[open] { animation: enter .3s ease both; }
-  .quiz-bar { height: 2px; background: #eceae6; }
-  .quiz-bar span { display: block; height: 100%; background: #1f4d3a; transform-origin: left; transition: transform .4s cubic-bezier(.34,1.3,.64,1); }
-  #quiz [hidden] { display: none !important; }
-  .field { display: block; }
-  .field span { display: block; font-size: 14px; line-height: 22px; font-weight: 500; }
-  .field input, .field textarea { width: 100%; margin-top: 8px; padding: 12px 16px; border: 1px solid #7c7c83; border-radius: 0; background: #fff; font: inherit; color: inherit; }
-  .field textarea { min-height: 112px; resize: vertical; }
-  .field input:focus-visible, .field textarea:focus-visible { outline: 2px solid #0b0b0c; outline-offset: 0; }
-  .choice { display: flex; align-items: center; gap: 16px; min-height: 56px; padding: 12px 16px; border: 1px solid #dedcd7; cursor: pointer; }
-  .choice:hover { background: #f6f5f3; }
-  .choice:active { opacity: .75; }
-  .choice:has(input:checked) { border-color: #1f4d3a; background: #f6f5f3; box-shadow: inset 0 0 0 1px #1f4d3a; }
-  .choice:has(input:focus-visible) { outline: 2px solid #0b0b0c; outline-offset: 2px; }
-  .choice input { width: 18px; height: 18px; flex: none; accent-color: #1f4d3a; }
-  .consent { display: flex; gap: 12px; align-items: flex-start; color: #505057; }
-  .consent input { width: 18px; height: 18px; margin-top: 3px; flex: none; accent-color: #1f4d3a; }
-  .inline-link { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
-  .inline-link:hover { color: #1f4d3a; }
-  .inline-link:active { opacity: .75; }
-  #quiz-notice:empty { display: none; }
-  .btn.dark { border-color: #0b0b0c; background: #0b0b0c; color: #fff; }
-  .btn.dark:hover { border-color: #1f4d3a; background: #1f4d3a; }
-  .close { display: grid; place-items: center; width: 48px; height: 48px; }
-  .close:hover { background: #eceae6; }
-  .close:active { opacity: .75; }
-  .calendar-slot { display: grid; place-items: center; min-height: 240px; padding: 24px; border: 1px dashed #7c7c83; background: #f6f5f3; text-align: center; color: #505057; }
-  .calendar-slot iframe { width: 100%; min-height: 640px; border: 0; }
-  .calendar-slot:has(iframe) { padding: 0; border: 0; background: none; }
-  @media (prefers-reduced-motion: reduce) { #quiz[open] { animation: none; } .quiz-bar span { transition: none; } }
-
-  /* Preview message for links that are still missing */
-  #notice { position: fixed; z-index: 20; left: 16px; right: 16px; bottom: 16px; max-width: 480px; margin-inline: auto; padding: 16px 24px; border: 1px solid #dedcd7; border-radius: 4px; background: #fff; box-shadow: 0 16px 40px -16px rgba(11,11,12,.28); }
-  #notice:empty { display: none; }
-
-  /* Navy background sampled from the reference screenshots, with a soft star field */
-  .navy { position: relative; isolation: isolate; overflow: hidden; background: linear-gradient(90deg, #10234d, #0f2042 35%, #0f1d3c 60%, #0f172a); }
-  .stars { position: absolute; z-index: -1; inset: 0; pointer-events: none; }
-  .stars::before, .stars::after { content: ""; position: absolute; inset: 0; background-repeat: repeat; }
-  .stars::before { background-size: 560px 480px; background-image: radial-gradient(1.5px 1.5px at 12% 18%, #8fabf0, transparent), radial-gradient(1px 1px at 38% 64%, #a8bdf2, transparent), radial-gradient(1.5px 1.5px at 71% 33%, #7d9aea, transparent), radial-gradient(1px 1px at 89% 82%, #a8bdf2, transparent); animation: twinkle 5s ease-in-out infinite alternate; }
-  .stars::after { background-size: 680px 560px; background-image: radial-gradient(1px 1px at 22% 78%, #b9c9f5, transparent), radial-gradient(1.5px 1.5px at 54% 12%, #7d9aea, transparent), radial-gradient(1px 1px at 80% 56%, #a8bdf2, transparent); animation: twinkle 7s ease-in-out -3s infinite alternate; }
-  @keyframes twinkle { from { opacity: .2; } to { opacity: .85; } }
-
-  /* Hero animation: dark dome, glowing ring, circling icons, pulsing lines and a blue glow */
-  .sky { position: absolute; z-index: -1; inset: 0; pointer-events: none; }
-  /* Not named "ring": Tailwind has its own .ring class, which draws a blue outline */
-  /* Marketing Expert seal (hero) */
-  .seal { width: 136px; height: 136px; margin-inline: auto; margin-bottom: 0; transform: rotate(-8deg); transition: transform .5s cubic-bezier(.34,1.56,.64,1); }
-  .seal:hover { transform: rotate(0deg) scale(1.04); }
-  @media (min-width: 768px) { .seal { width: 152px; height: 152px; } }
-  .seal svg { width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 10px 24px rgba(5,10,30,.45)) drop-shadow(0 2px 6px rgba(134,196,168,.12)); }
-  .seal-fill { fill: #0f1d3c; }
-  .seal-line { fill: none; stroke: #86c4a8; }
-  .seal-star { fill: #86c4a8; }
-  .seal-ring-text { letter-spacing: .22em; font: 500 10.5px Jost, "Helvetica Neue", Arial, sans-serif; fill: #ffffff; }
-  .seal-big { font: 400 34px "Libre Caslon Text", Georgia, serif; fill: #ffffff; letter-spacing: -.02em; }
-  .seal-small { font: 500 8px Jost, "Helvetica Neue", Arial, sans-serif; letter-spacing: .2em; fill: #86c4a8; }
-  @media (prefers-reduced-motion: reduce) { .seal { transition: none; } }
-  .hero-ring { position: absolute; left: 50%; top: 958px; width: 0; height: 0; }
-  @media (max-width: 767px) { .hero-ring { top: 990px; } }
-  @media (min-width: 1024px) { .hero-ring { top: 895px; } }
-  .dome { position: absolute; left: -950px; top: -950px; width: 1900px; height: 1900px; border-radius: 50%; background: radial-gradient(circle closest-side, #10111a 0, #10111a 756px, rgba(40,72,158,.62) 763px, rgba(30,58,132,.36) 805px, transparent 890px); }
-  .glow { position: absolute; left: 50%; bottom: 0; width: 1500px; height: 480px; margin-left: -750px; background: radial-gradient(ellipse 50% 100% at 50% 100%, rgba(23,72,178,.8), rgba(20,58,140,.4) 45%, transparent); animation: breathe 6s ease-in-out infinite alternate; }
-  @keyframes breathe { from { opacity: .65; } to { opacity: 1; } }
-  .orbit { position: absolute; width: 0; height: 0; animation: orbit 90s linear infinite; }
-  @keyframes orbit { to { transform: rotate(360deg); } }
-  .orbit i { position: absolute; display: grid; place-items: center; width: var(--s); height: var(--s); left: calc(var(--s) / -2); top: calc(var(--s) / -2); border: 1px solid rgba(140,165,235,.42); border-radius: 11px; background: linear-gradient(150deg, #1b2135, #1a2a5c); color: #b4c2ea; transform: rotate(var(--a)) translateY(-748px) rotate(var(--r)); }
-  .orbit svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: square; }
-  .grid-line { display: none; position: absolute; animation: breathe 4s ease-in-out infinite alternate; }
-  .grid-line.h { height: 1px; background: linear-gradient(90deg, transparent, rgba(110,145,235,.32), transparent); }
-  .grid-line.v { width: 1px; background: linear-gradient(transparent, rgba(110,145,235,.32), transparent); }
-  .grid-line:nth-child(even) { animation-delay: -2s; }
-  @media (min-width: 1100px) { .grid-line { display: block; } }
-  @media (prefers-reduced-motion: reduce) { .stars::before, .stars::after, .glow, .orbit, .grid-line { animation: none; } }
-
-  @keyframes enter { from { opacity: 0; transform: translateY(8px); } }
-  .enter { animation: enter .3s ease both; }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .enter { animation: none; } }
-</style>
+<script src="tw-config.js"></script>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
 
@@ -224,15 +55,26 @@
       </ul>
     </div>
   </nav>
-  <header class="container-max flex items-center justify-between gap-4 pt-5">
-    <a href="#top" class="logo edge" aria-label="Lam Media Group, home"><img src="Brand%20Assets/lam-media-group-primary-white.png" alt="Lam Media Group" width="168" height="112"></a>
-    <nav class="flex items-center gap-6" aria-label="Main">
-      <a href="#how" class="link hidden py-3 md:block">How it works</a>
-      <a href="#offers" class="link py-3">Offers</a>
-      <a href="#channels" class="link hidden py-3 md:block">Channels</a>
+  <header class="container-max relative z-20 flex items-center justify-between gap-4 pt-5">
+    <a href="index.html" class="logo edge" aria-label="Lam Media Group, home"><img src="Brand%20Assets/lam-media-group-primary-white.png" alt="Lam Media Group" width="168" height="112"></a>
+    <nav class="site-nav hidden items-center gap-6 md:flex" aria-label="Main">
+      <a href="about.html" class="link py-3">About Jen</a>
+      <a href="services.html" class="link py-3">Services</a>
+      <a href="join.html" class="link py-3">Community</a>
+      <a href="#" class="btn primary compact" data-link="booking">Book a call</a>
     </nav>
+    <details class="menu md:hidden">
+      <summary aria-label="Open menu">Menu <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+      <nav class="menu-panel site-nav" aria-label="Main">
+          <a href="index.html" class="link" aria-current="page">Home</a>
+          <a href="about.html" class="link">About Jen</a>
+          <a href="services.html" class="link">Services</a>
+          <a href="join.html" class="link">Community</a>
+          <a href="#" class="btn primary" data-link="booking">Book a call</a>
+      </nav>
+    </details>
   </header>
-  <section id="hero" class="container-max enter flex flex-col items-center pb-9 pt-[128px] text-center md:pt-[136px] lg:pt-[176px]">
+  <section id="hero" class="container-max enter flex flex-col items-center pb-9 pt-[112px] text-center md:pt-[120px] lg:pt-[152px]">
     <p class="label text-on-panel-muted">Marketing agency for entrepreneurs</p>
     <h1 class="display-xl mt-5">Build a Brand People Trust, <br class="hidden lg:block">Follow, and Pay For.</h1>
     <p class="lead mx-auto mt-6 text-center text-on-panel-muted" style="text-wrap:balance">We help entrepreneurs get clear on their offer, get seen online, and get every lead followed up automatically.</p>
@@ -322,7 +164,7 @@
           </ul>
           <div class="mt-auto pt-6">
             <p class="small muted mt-4">Shared on your intro call.</p>
-            <a href="#" class="btn mt-5" data-link="booking" aria-label="Book a free intro call about The Launch Sprint">Book a free intro call</a>
+            <a href="services.html#launch" class="btn mt-5" aria-label="See the details of The Launch Sprint">See the details</a>
           </div>
         </article>
 
@@ -335,75 +177,29 @@
             <li>A lead pipeline built for your business</li>
             <li>Automated follow-up by text and email</li>
           </ul>
-          <a href="#grow-system" class="inline-link small mt-4 self-start py-1 font-medium">See everything included</a>
           <div class="mt-auto pt-6">
             <p class="small muted mt-4">Shared on your intro call.</p>
-            <a href="#" class="btn mt-5" data-link="booking" aria-label="Book a free intro call about The Grow Smarter System">Book a free intro call</a>
+            <a href="services.html#grow" class="btn mt-5" aria-label="See everything included in The Grow Smarter System">See everything included</a>
           </div>
         </article>
       </div>
+    </div>
+  </section>
 
-      <section id="grow-system" class="grow-panel mt-5 text-on-panel" aria-labelledby="grow-system-title">
-        <div class="grid gap-6 lg:grid-cols-[1fr_2fr] lg:gap-8">
-          <div>
-            <p class="label text-on-panel-muted">Inside The Grow Smarter System</p>
-            <h3 class="headline mt-3" id="grow-system-title">Everything included</h3>
-            <p class="mt-4 text-on-panel-muted">One system replaces the separate tools most businesses pay for today.</p>
-          </div>
-          <ul class="grow-list">
-            <li>CRM with unlimited contacts and unlimited users</li>
-            <li>Website and funnel builder, with hosting and SSL included</li>
-            <li>Email and two-way text marketing</li>
-            <li>Conversational AI that replies to leads and answers questions</li>
-            <li>Missed-call text back, so no call goes unanswered</li>
-            <li>Calendars with automatic meeting reminders</li>
-            <li>Automated review requests and reputation management</li>
-            <li>Sales pipeline, analytics, and reporting</li>
-            <li>Workflow automation that connects it all</li>
-            <li>And much more</li>
-          </ul>
-        </div>
-      </section>
-
-      <div class="mt-7 border-t border-[#34446b] text-on-panel">
-        <div class="grid gap-3 border-b border-[#34446b] py-5 lg:grid-cols-3 lg:items-center lg:gap-5">
-          <div>
-            <p class="label text-on-panel-muted">Add-on</p>
-            <h3 class="title mt-2">The 30-Day Email Sequence</h3>
-          </div>
-          <p class="text-on-panel-muted">A 30-day email sequence for new leads, added to your Launch Sprint.</p>
-          <p class="small text-on-panel-muted lg:text-right">Shared on your intro call.</p>
-        </div>
-        <div class="grid gap-3 border-b border-[#34446b] py-5 lg:grid-cols-3 lg:items-center lg:gap-5">
-          <div>
-            <p class="label text-on-panel-muted">Add-on</p>
-            <h3 class="title mt-2">The Growth Partner Plan</h3>
-          </div>
-          <p class="text-on-panel-muted">Ongoing updates and care for Grow Smarter System clients.</p>
-          <p class="small text-on-panel-muted lg:text-right">Shared on your intro call.</p>
-        </div>
+  <section id="meet-jen" class="section bg-surface">
+    <div class="container-max grid items-center gap-7 md:grid-cols-[minmax(0,360px)_1fr] md:gap-9">
+      <!-- Swap this panel for a photo of Jen when it is ready: <img src="..." alt="Jen Lam"> -->
+      <div class="teaser-mark"><img src="Brand%20Assets/lam-media-group-primary-black.png" alt="" width="300" height="200"></div>
+      <div>
+        <p class="label text-ink-muted">Meet Jen</p>
+        <h2 class="headline mt-3">More than 10 years in business with marketing services</h2>
+        <p class="lead mt-4 text-ink-muted">I'm Jen Lam, founder of Lam Media Group. I help entrepreneurs get clear, get seen and get every lead followed up.</p>
+        <a href="about.html" class="btn dark mt-6">Read my story</a>
       </div>
     </div>
   </section>
 
-  <section id="channels" class="section bg-surface">
-    <div class="container-max">
-      <h2 class="headline text-ink">Lam Media connects you with all your channels</h2>
-      <p class="lead mt-4 text-ink">Your leads get texts and emails automatically, so nothing slips away while you run your business.</p>
-      <div class="mt-7 text-center">
-        <span class="logo !cursor-default"><img src="Brand%20Assets/lam-media-group-primary-black.png" alt="Lam Media Group" width="168" height="112"></span>
-      </div>
-      <div class="trunk mt-4" aria-hidden="true"></div>
-      <ul class="channels mt-5 md:mt-0">
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>Email</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H11l-5 4v-4H4zM8 10h.01M12 10h.01M16 10h.01"/></svg>Text Message</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10.500 6-3.500M9 13.500l6 3.500"/></svg>Social</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 20c0-8 14-8 14 0M16 4c5 0 5 8 0 8M18 14c3 1 4 3 4 6"/></svg>CRM</li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="start" class="section navy on-dark text-on-panel">
+  <section class="section navy on-dark text-on-panel">
     <div class="stars" aria-hidden="true"></div>
     <div class="container-max text-center">
       <img class="mx-auto h-auto w-[240px]" src="Brand%20Assets/lam-media-group-primary-white.png" alt="Lam Media Group" width="240" height="160">
@@ -417,15 +213,16 @@
   <div class="container-max">
     <div class="grid gap-7 border-t border-[#34446b] py-8 md:grid-cols-[1fr_auto_auto] md:gap-9">
       <div>
-        <a href="#top" class="logo edge" aria-label="Lam Media Group, back to top"><img src="Brand%20Assets/lam-media-group-primary-white.png" alt="Lam Media Group" width="168" height="112"></a>
+        <a href="index.html" class="logo edge" aria-label="Lam Media Group, home"><img src="Brand%20Assets/lam-media-group-primary-white.png" alt="Lam Media Group" width="168" height="112"></a>
         <p class="mt-4">Be Bold. Build a Brand.</p>
       </div>
       <nav aria-label="Footer">
         <p class="label">Explore</p>
         <ul class="mt-3 text-on-panel-muted">
-          <li><a class="link inline-block py-1" href="#how">How it works</a></li>
-          <li><a class="link inline-block py-1" href="#offers">Offers</a></li>
-          <li><a class="link inline-block py-1" href="#channels">Channels</a></li>
+          <li><a class="link inline-block py-1" href="index.html">Home</a></li>
+          <li><a class="link inline-block py-1" href="about.html">About Jen</a></li>
+          <li><a class="link inline-block py-1" href="services.html">Services</a></li>
+          <li><a class="link inline-block py-1" href="join.html">Community</a></li>
         </ul>
       </nav>
       <nav aria-label="Follow Jen Lam">
@@ -445,201 +242,6 @@
   </div>
 </footer>
 
-<dialog id="quiz" aria-labelledby="quiz-title">
-  <form id="quiz-form" novalidate>
-    <div class="quiz-bar" aria-hidden="true"><span id="quiz-progress"></span></div>
-    <div class="flex items-center justify-between gap-4 pl-5 pr-2 pt-2 md:pl-6">
-      <p class="label text-ink-muted" id="quiz-count">Question 1 of 5</p>
-      <button type="button" class="close" id="quiz-close" aria-label="Close"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
-    </div>
-
-    <div class="px-5 pb-6 pt-3 md:px-6">
-      <h2 class="title" id="quiz-title" tabindex="-1">A few quick questions so we can prepare</h2>
-
-      <fieldset class="quiz-step mt-5" data-step>
-        <legend class="text-ink-muted">How can we reach you?</legend>
-        <div class="mt-5 grid gap-4 sm:grid-cols-2">
-          <label class="field"><span>First name</span><input name="first_name" autocomplete="given-name" required></label>
-          <label class="field"><span>Last name</span><input name="last_name" autocomplete="family-name" required></label>
-        </div>
-        <label class="field mt-4"><span>Email</span><input name="email" type="email" autocomplete="email" required></label>
-        <p class="small mt-2 text-ink-muted">By signing up, you agree to receive emails from Lam Media Group. You can unsubscribe at any time using the link in any email or by emailing <a class="inline-link" href="mailto:admin@lammediagroup.com">admin@lammediagroup.com</a>. See our <a class="inline-link" target="_blank" rel="noopener" href="#" data-link="privacy">Privacy Policy</a>.</p>
-        <label class="field mt-4"><span>Phone</span><input name="phone" type="tel" autocomplete="tel" required></label>
-        <label class="consent small mt-3"><input type="checkbox" name="sms_consent" value="yes"><span>Yes, text me. I agree to receive recurring text messages from Lam Media Group at the number I provided, including updates about events, the community, and offers. Consent is not a condition of any purchase. Message frequency varies. Message and data rates may apply. Reply STOP to cancel or HELP for help. See our <a class="inline-link" target="_blank" rel="noopener" href="#" data-link="privacy">Privacy Policy</a> and <a class="inline-link" target="_blank" rel="noopener" href="#" data-link="terms">Terms of Use</a>.</span></label>
-      </fieldset>
-
-      <fieldset class="quiz-step mt-5" data-step hidden>
-        <legend class="text-ink-muted">Tell us about your business.</legend>
-        <label class="field mt-5"><span>What do you do, and who do you serve?</span><textarea name="business" required></textarea></label>
-        <label class="field mt-4"><span>Website or main social account (optional)</span><input name="website" autocomplete="url"></label>
-      </fieldset>
-
-      <fieldset class="quiz-step mt-5" data-step hidden>
-        <legend class="text-ink-muted">Where are you stuck right now?</legend>
-        <div class="mt-5 grid gap-3">
-          <label class="choice"><input type="radio" name="stuck" value="Getting clear on my offer" required>Getting clear on my offer</label>
-          <label class="choice"><input type="radio" name="stuck" value="Getting seen online">Getting seen online</label>
-          <label class="choice"><input type="radio" name="stuck" value="Following up with leads">Following up with leads</label>
-          <label class="choice"><input type="radio" name="stuck" value="Not sure yet">Not sure yet</label>
-        </div>
-      </fieldset>
-
-      <fieldset class="quiz-step mt-5" data-step hidden>
-        <legend class="text-ink-muted">How soon do you want to start?</legend>
-        <div class="mt-5 grid gap-3">
-          <label class="choice"><input type="radio" name="timing" value="Now" required>Now</label>
-          <label class="choice"><input type="radio" name="timing" value="In 1 to 3 months">In 1 to 3 months</label>
-          <label class="choice"><input type="radio" name="timing" value="Just exploring">Just exploring</label>
-        </div>
-      </fieldset>
-
-      <fieldset class="quiz-step mt-5" data-step hidden>
-        <legend class="text-ink-muted">What could you invest in marketing help each month?</legend>
-        <!-- Placeholder ranges: change these to match your offers -->
-        <div class="mt-5 grid gap-3">
-          <label class="choice"><input type="radio" name="budget" value="Under $500" required>Under $500</label>
-          <label class="choice"><input type="radio" name="budget" value="$500 to $1,500">$500 to $1,500</label>
-          <label class="choice"><input type="radio" name="budget" value="$1,500 to $3,000">$1,500 to $3,000</label>
-          <label class="choice"><input type="radio" name="budget" value="Over $3,000">Over $3,000</label>
-          <label class="choice"><input type="radio" name="budget" value="Not sure yet">Not sure yet</label>
-        </div>
-      </fieldset>
-
-      <div class="quiz-step mt-5" id="quiz-done" hidden>
-        <p class="text-ink-muted" id="quiz-thanks"></p>
-        <div class="mt-5 border border-line p-5" id="quiz-community" hidden>
-          <p class="label text-ink-muted">A good first step</p>
-          <p class="mt-2">The Bold Builders Community: networking Zooms every two weeks and a WhatsApp growth group, for $29 per month.</p>
-          <a href="join.html" class="btn mt-4">Join the Community</a>
-        </div>
-        <p class="mt-6 font-medium">Pick a time for your intro call</p>
-        <div class="calendar-slot mt-3" id="quiz-calendar"></div>
-      </div>
-
-      <p class="small mt-5 border border-line bg-raised px-4 py-3" id="quiz-notice" role="status"></p>
-
-      <div class="mt-6 flex flex-col-reverse gap-3 sm:flex-row sm:justify-between" id="quiz-nav">
-        <button type="button" class="btn" id="quiz-back">Back</button>
-        <button type="submit" class="btn dark" id="quiz-next">Next</button>
-      </div>
-    </div>
-  </form>
-</dialog>
-
-<div id="notice" role="status"></div>
-
-<script>
-  // Paste each full web address between the quotes. Every matching button updates at once.
-  const LINKS = {
-    booking: '',     // HighLevel calendar link (shown after the questions)
-    answers: '',     // HighLevel inbound webhook URL (receives the answers)
-    privacy: 'privacy-policy.html',
-    terms: 'terms-of-use.html'
-  };
-  const NAMES = { booking: 'booking link', privacy: 'privacy policy', terms: 'terms of use' };
-
-  // Hero icons that circle the ring: [angle, tilt, size, icon]
-  const ICONS = {
-    mail: 'M3 5h18v14H3zM3 6l9 7 9-7',
-    text: 'M4 4h16v12H11l-5 4v-4H4zM8 10h.01M12 10h.01M16 10h.01',
-    send: 'm3 11 18-7-7 17-3-7zM11 14l5-5',
-    calendar: 'M4 5h16v15H4zM4 10h16M8 3v4M16 3v4M8 14h2M14 14h2',
-    pen: 'm4 20 3-10 7-3 3 3-3 7zM4 20l6-6M14 7l3-3 3 3-3 3',
-    spark: 'm10 6 2 5 5 2-5 2-2 5-2-5-5-2 5-2zM18 3v5M15.500 5.500h5',
-    people: 'M9 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8M2 20c0-8 14-8 14 0M16 4c5 0 5 8 0 8M18 14c3 1 4 3 4 6',
-    page: 'M3 4h18v16H3zM3 9h18M7 13h6M7 16h4'
-  };
-  document.querySelector('#orbit').innerHTML = [
-    [-58.6, 98, 40, 'page'], [-22.5, 60, 46, 'send'], [13.3, -18, 46, 'people'], [41.9, -44, 52, 'mail'], [70.2, -30, 40, 'spark'],
-    [104, 20, 46, 'text'], [138, 10, 40, 'pen'], [172, 0, 50, 'calendar'], [206, 25, 42, 'send'], [240, 10, 46, 'text'], [271, 10, 42, 'mail']
-  ].map(([a, r, s, n]) => `<i style="--a:${a}deg;--r:${r}deg;--s:${s}px"><svg viewBox="0 0 24 24"><path d="${ICONS[n]}"/></svg></i>`).join('');
-
-  const notice = document.querySelector('#notice');
-  let timer;
-  const say = text => {
-    const box = document.querySelector('#quiz').open ? document.querySelector('#quiz-notice') : notice;
-    box.textContent = text;
-    clearTimeout(timer);
-    timer = setTimeout(() => { box.textContent = ''; }, 5000);
-  };
-  const missing = e => { e.preventDefault(); say(`Preview only: the ${NAMES[e.currentTarget.dataset.link]} has not been added yet.`); };
-  document.querySelectorAll('[data-link]').forEach(a => {
-    const key = a.dataset.link;
-    if (key === 'booking') { a.addEventListener('click', e => { e.preventDefault(); openQuiz(); }); return; }
-    if (LINKS[key]) { a.href = LINKS[key]; return; }
-    a.addEventListener('click', missing);
-  });
-
-  // Booking questionnaire: five short steps, then the calendar
-  const quiz = document.querySelector('#quiz'), form = document.querySelector('#quiz-form');
-  const steps = [...form.querySelectorAll('[data-step]')], done = form.querySelector('#quiz-done');
-  const back = form.querySelector('#quiz-back'), next = form.querySelector('#quiz-next');
-  let step = 0;
-
-  function show(n) {
-    step = n;
-    steps.forEach((s, i) => { s.hidden = i !== n; });
-    done.hidden = n < steps.length;
-    form.querySelector('#quiz-nav').hidden = n >= steps.length;
-    form.querySelector('#quiz-progress').style.transform = `scaleX(${Math.min(n + 1, steps.length) / steps.length})`;
-    form.querySelector('#quiz-count').textContent = n < steps.length ? `Question ${n + 1} of ${steps.length}` : 'Almost done';
-    form.querySelector('#quiz-title').textContent = n < steps.length ? 'A few quick questions so we can prepare' : 'Thank you';
-    back.style.visibility = n === 0 ? 'hidden' : '';
-    next.textContent = n === steps.length - 1 ? 'See available times' : 'Next';
-  }
-
-  function openQuiz() {
-    if (step >= steps.length) { form.reset(); show(0); }
-    quiz.showModal();
-  }
-
-  form.querySelector('#quiz-close').addEventListener('click', () => quiz.close());
-  quiz.addEventListener('click', e => { if (e.target === quiz) quiz.close(); });
-  back.addEventListener('click', () => { show(step - 1); form.querySelector('#quiz-title').focus(); });
-
-  form.addEventListener('submit', async e => {
-    e.preventDefault();
-    const fields = [...steps[step].querySelectorAll('input, textarea')];
-    const bad = fields.find(f => !f.checkValidity());
-    if (bad) { bad.reportValidity(); return; }
-    if (step < steps.length - 1) { show(step + 1); form.querySelector('#quiz-title').focus(); return; }
-
-    const data = Object.fromEntries(new FormData(form));
-    data.sms_consent = data.sms_consent === 'yes' ? 'yes' : 'no';
-    data.source = 'Website intro call questionnaire';
-    if (LINKS.answers) {
-      try { await fetch(LINKS.answers, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) }); }
-      catch { /* still show the calendar so nobody gets stuck */ }
-    }
-
-    // Suggest the community to people who are exploring or on the smallest budget
-    const early = data.timing === 'Just exploring' || data.budget === 'Under $500';
-    form.querySelector('#quiz-thanks').textContent = `Thanks, ${data.first_name}. Your answers help us make the most of your call.`;
-    form.querySelector('#quiz-community').hidden = !early;
-
-    const slot = form.querySelector('#quiz-calendar');
-    if (LINKS.booking) {
-      const url = new URL(LINKS.booking);
-      ['first_name', 'last_name', 'email', 'phone'].forEach(k => url.searchParams.set(k, data[k]));
-      slot.innerHTML = '';
-      const frame = document.createElement('iframe');
-      frame.src = url; frame.title = 'Book your intro call';
-      slot.append(frame);
-    } else {
-      // No calendar yet: send the answers by email so the lead is not lost
-      const body = Object.entries(data).map(([k, v]) => `${k.replace(/_/g, ' ')}: ${v}`).join('\n');
-      const mail = `mailto:admin@lammediagroup.com?subject=${encodeURIComponent('Intro call request')}&body=${encodeURIComponent(body)}`;
-      slot.innerHTML = '';
-      const p = document.createElement('p');
-      p.textContent = 'One last step: send us your answers and we will reply within one business day with times for your call. ';
-      const a = document.createElement('a');
-      a.href = mail; a.className = 'btn primary mt-4'; a.textContent = 'Send my answers';
-      slot.append(p, a);
-    }
-    show(steps.length);
-    form.querySelector('#quiz-title').focus();
-  });
-  show(0);
-</script>
+<script src="site.js"></script>
 </body>
 </html>
